@@ -1,11 +1,128 @@
-#EXTINF:-1 group-title="افلام" tvg-logo="https://thfvnext.bing.com/th/id/OIP.szcTqEOdepBu_3q5ACkyswHaHa?w=80&h=80&c=1&bgcl=b0a0e5&r=0&o=7&pid=ImgRC&rm=3" ,group-title="FILM", افلام
-https://raw.githubusercontent.com/raid35/channel-links/main/ALGERIA.m3u
+EXTINF:-1 tvg-id="" tvg-name="قرإن الكريم" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrugKiVmcCg-dwVYlfYEYNwIjmrBEAdHBsPmlC5Vqz5w&s=10",group-title="قرإن الكريم ",قرإن الكريم
+https://raw.githubusercontent.com/raid35/Arab/main/quran.m3u
 
-#EXTINF:-1 tvg-id="" tvg-name="مسلاسلات" tvg-logo="https://f.top4top.io/p_3700tze6q1.jpg" group-logo="https://raw.githubusercontent.com/hpmurah2u/pejal/PEJAL/logo%20astro%20go%20petak.png" group-title="Séries",مسلاسلات
-https://raw.githubusercontent.com/raid35/channel-links/main/8K.m3u
+#EXTINF:-1 tvg-id="MBC " tvg-name="4K " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThVHWNa3Ga-G1lSR7d6IW1bkycE9M5rMRQ2V1hFt3PXjtfYhQsruUA0Vw-&s=10" group-title="4K", 4K
+https://raw.githubusercontent.com/raid35/bein/main/4K.m3u
 
-#EXTINF:-1 group-title="افلام" tvg-logo="https://thfvnext.bing.com/th/id/OIP.szcTqEOdepBu_3q5ACkyswHaHa?w=80&h=80&c=1&bgcl=b0a0e5&r=0&o=7&pid=ImgRC&rm=3" ,group-title="FILM", افلام
+#EXTINF:-1 tvg-id="" tvg-name="ALGERIA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXl0VxgKj5P_YyoJ8limOdPwgVdJBH9fOn6h1JjTNDVQ&s=10",group-title="ALGERIA", ALGERIA
+https://raw.githubusercontent.com/raid35/Arab/main/ALGERIA.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|VIP| FRANCE" tvg-logo="https://i.postimg.cc/YC20qHYs/canal.png ",group-title="|VIP| FRANCE", |VIP| FRANCE
+https://raw.githubusercontent.com/raid35/myCANAL/main/VIP_fr
+
+#EXTINF:-1 tvg-id="EYGEPT " tvg-name="STCtv EYGEPT " tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/ONE_264_Color.png" group-title="STCtv EYGEPT", STCtv EYGEPT
+https://raw.githubusercontent.com/raid35/Arab/main/EYGEPT
+
+#EXTINF:-1 tvg-id="MBC " tvg-name="STCtv MBC " tvg-logo="https://i.top4top.io/p_3741rpnwy1.png" group-title="STCtv MBC", STCtv MBC
+https://raw.githubusercontent.com/raid35/Arab/main/MBC.m3u
+
+#EXTINF:-1 tvg-id="MBC شاهد" tvg-name="MBC شاهد" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpXFiSv50Xj79dp6L_1qh17eMjx61iBX1LqHLswJSiJWAfyH5xerkjUkc&s=10",group-title="MBC شاهد", MBC شاهد
+https://raw.githubusercontent.com/raid35/Arab/main/mbc_shahid.m3u
+
+#EXTINF:-1 tvg-logo="https://kgn8e7pxwwfp.merlincdn.net/content/N/W4/273207/logo_50.png" group-title="STCtv ART Rotana",|VIP| STCtv ART Rotana
+https://raw.githubusercontent.com/raid35/Arab/main/ART.m3u
+
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/HGTV_264_Color.png" group-title="STCtv DOC",|VIP| STCtv DOC
+https://raw.githubusercontent.com/raid35/Arab/main/STC_DOC
+
+#EXTINF:-1 tvg-id="" tvg-name="قنوات الأفلم"  tvg-logo="https://a.top4top.io/p_3879b6qm41.jpg",group-title="قنوات الأفلم",قنوات الأفلم 
+https://raw.githubusercontent.com/raid35/Arab/main/chan_film.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="MUSIC" tvg-logo="https://j.top4top.io/p_3741nas731.jpg",group-title="MUSIC", MUSIC
+https://raw.githubusercontent.com/siksa40/xPola-Player/main/MUSIC.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|VIP| Bein Sport" tvg-logo="https://h.top4top.io/p_37494dcdl1.png", group-title="|VIP| Bein Sport", |VIP| Bein Sport
+https://raw.githubusercontent.com/raid35/bein/main/Bein_vip.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|VIP| STARZPLAYARABIA SPORT" tvg-logo="https://yinixshop.com/wp-content/uploads/2022/06/%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83-%D8%B4%D8%A7%D9%87%D8%AF-VIP-SPORT-%D8%B3%D9%86%D8%A9.jpg ", group-title="|VIP| STARZPLAYARABIA SPORT", |VIP| STARZPLAYARABIA SPORT
+https://raw.githubusercontent.com/raid35/bein/main/STARZPLAY_SPORT.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|VIP| shahid SPORT" tvg-logo="http://tv.asc.vg/shahid.sport.png",group-title="|VIP| shahid SPORT", |VIP| shahid SPORT
+https://raw.githubusercontent.com/raid35/bein/main/shahid_SPORT.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="Thmanayh" tvg-logo="http://tv.asc.vg/shahid.sport.png",group-title="Thmanayh", Thmanayh
+https://raw.githubusercontent.com/raid35/bein/main/thmanyah.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|VIP| USA" tvg-logo="https://www.pngmart.com/files/17/USA-Flag-Transparent-PNG.png",group-title="|VIP| USA",|VIP| USA
+https://raw.githubusercontent.com/raid35/europe/main/usa
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|VIP| SKY TNT" tvg-logo="https://i.ibb.co.com/7dNPfNGB/Tntsports1.png",group-title="|VIP| SKY TNT",|VIP| SKY TNT
+https://raw.githubusercontent.com/raid35/europe/main/VIP_UK
+
+#EXTINF:-1 tvg-id="ARENA PREMIUM" tvg-name="|VIP| ARENA PREMIUM" tvg-logo="https://bigtv.rs/logo_kanala/arena_premium_4_hd.png", group-title="|VIP| ARENA PREMIUM",|VIP| ARENA PREMIUM
+https://raw.githubusercontent.com/raid35/europe/main/as_premium
+
+#EXTINF:-1 tvg-id="" tvg-name="|VIP| SPORT_UROP" tvg-logo="https://i.top4top.io/p_3740rzbk81.png", group-title="|VIP| SPORT_UROP", |VIP| SPORT_UROP
+https://raw.githubusercontent.com/raid35/europe/main/SPORT_UROP.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="AL-FAJER TV" tvg-logo="https://images.seeklogo.com/logo-png/21/2/pray-for-palestine-logo-png_seeklogo-210796.png",group-title="AL-FAJER TV", AL-FAJER TV
+https://raw.githubusercontent.com/raid35/channel-links/main/palestine.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|FR| DAZN" tvg-logo="https://play-lh.googleusercontent.com/2m6bTc0_zIgzimPNQo_ZfZkhGHEjBXJIPbIs3_wliCXm4VTNkLW31yMMUqmB7Vpn51Fed62sUv91YtC1kRcZAQ=w240-h480-rw",group-title="|FR| DAZN",|FR| DAZN
+https://raw.githubusercontent.com/raid35/myCANAL/main/DAZN_FR.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|FR| CANAL SPORT" tvg-logo="https://i.postimg.cc/YC20qHYs/canal.png",group-title="|FR| CANAL SPORT",|FR| CANAL SPORT
+https://raw.githubusercontent.com/raid35/myCANAL/main/CANAL_SPORT.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|AF| CANAL SPORT" tvg-logo="https://i.postimg.cc/YC20qHYs/canal.png",group-title="|AF| CANAL SPORT",|AF| CANAL SPORT
+https://raw.githubusercontent.com/raid35/myCANAL//main/AF_CANAL.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|SK| CANAL SPORT" tvg-logo="https://www.satelitnatv.sk/obrazky/loga_stanic/50/canal_sport_m7_50.png",group-title="|SK| CANAL SPORT",|SK| CANAL SPORT
+https://raw.githubusercontent.com/raid35/myCANAL/main/SK_CANAL.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|FR| Ligue1" tvg-logo="https://ligue1.com/images/Logo_Ligue1.webp",group-title="|FR| Ligue1",|FR| Ligue1
+https://raw.githubusercontent.com/raid35/myCANAL/main/Ligue1.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|FR| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png",group-title="|FR| BEIN Sport",|FR| BEIN Sport
+https://raw.githubusercontent.com/raid35/myCANAL/main/Bein_FR.m3u
+
+#EXTINF:-1 tvg-id="ALWAN" tvg-name="|AR| ALWAN SPORT" tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="ALWAN",group-title="|AR| ALWAN SPORT", |AR| ALWAN SPORT
 https://raw.githubusercontent.com/raid35/bein/main/ALWAN.m3u
 
-#EXTINF:-1 tvg-id="816" tvg-name="SPOTV" tvg-logo="https://f.top4top.io/p_3700tze6q1.jpg" group-logo="https://raw.githubusercontent.com/hpmurah2u/pejal/PEJAL/logo%20astro%20go%20petak.png", مسالسلات
-https://raid35.github.io/docs/lion_SEIR.html
+#EXTINF:-1 tvg-id="SOLO SPORT" tvg-name="|AR| SOLO SPORT" tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title="|AR| SOLO SPORT", |AR| SOLO SPORT
+https://raw.githubusercontent.com/raid35/bein/main/SOLO_SP.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="وقت المباريات" tvg-logo="https://images.seeklogo.com/logo-png/45/1/tod-tv-logo-png_seeklogo-457286.png",group-title=" وقت المباريات",وقت المباريات
+https://raw.githubusercontent.com/raid35/bein/main/bein_max.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="tod TV" tvg-logo="https://images.seeklogo.com/logo-png/45/1/tod-tv-logo-png_seeklogo-457286.png",group-title=" TOD TV", TOD TV SPORT
+https://raw.githubusercontent.com/raid35/bein/main/tod.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|4K| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png", group-title="|4K| BEIN Sport", |4K| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/beink.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|SS| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png", group-title="|SS| BEIN Sport", |SS| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/bein_SS.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|NM| BEIN Sport" tvg-logo="https://play-lh.googleusercontent.com/mUa4lDfw_Z_obhV2Zcueygw2fhZIad8qgGs1WV8nKleFSxNwVmmbx61qmwxMpsKVc4U=w240-h480-rw ",group-title="|NM| BEIN Sport",|NM| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/8k.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|G| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png",group-title="|8K| BEIN Sport", |8K| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/BEIN_8.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|SD| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png",group-title="|SD| BEIN Sport", |SD| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/BEIN_SA.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|G| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png",group-title="|G| BEIN Sport", |G| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/ostora.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|AP| BEIN Sport" tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png",group-title="|AP| BEIN Sport", |AP| BEIN Sport
+https://raw.githubusercontent.com/raid35/bein/main/MYHD.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="OSN BEIN Entertainment" tvg-logo="https://i.ibb.co/z2nRPPx/BEIN-ENTER.png",group-title="OSN BEIN Entertainment", OSN BEIN Entertainment
+https://raw.githubusercontent.com/raid35/Arab/main/novaler-Bein-Mov.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|FR| myCANAL_CINEMA" tvg-logo="https://i.postimg.cc/YC20qHYs/canal.png ",group-title="|FR| myCANAL_CINEMA", |FR| myCANAL_CINEMA
+https://raw.githubusercontent.com/raid35/myCANAL/main/myCANAL_CINEMA.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|FR| myCANAL TNT" tvg-logo="https://i.postimg.cc/YC20qHYs/canal.png ",group-title="|FR| myCANAL TNT", |FR| myCANAL TNT
+https://raw.githubusercontent.com/raid35/myCANAL/main/TNT.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="|FR| myCANAL DUCUMENTAIRE" tvg-logo="https://i.postimg.cc/YC20qHYs/canal.png ",group-title="|FR| myCANAL DUCUMENTAIRE", |FR| myCANAL DUCUMENTAIRE
+https://raw.githubusercontent.com/raid35/myCANAL/main/Docs-fr.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-u0uOdujAViWs4ZkNfjxmlnrhmc5lwtgbk6JCmJ79ug&s=10",group-title="ألأخبار", ألأخبار
+https://raw.githubusercontent.com/raid35/Arab/main/NEWS
+
+#EXTINF:-1 tvg-id="" tvg-name="sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVTCmMu7aWMdwkRk6gWVvd4fOT73yq7su82t735HmuCA&s=10",group-title="sport",sport
+https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.m3u
