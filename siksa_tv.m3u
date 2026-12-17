@@ -122,7 +122,7 @@ https://raw.githubusercontent.com/raid35/myCANAL/main/TNT.m3u
 https://raw.githubusercontent.com/raid35/myCANAL/main/Docs-fr.m3u
 
 #EXTINF:-1 tvg-id="" tvg-name="News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-u0uOdujAViWs4ZkNfjxmlnrhmc5lwtgbk6JCmJ79ug&s=10",group-title="ألأخبار", ألأخبار
-https://raw.githubusercontent.com/raid35/Arab/main/NEWS
+https://web.dramalive.cc/
 
 #EXTINF:-1 tvg-id="" tvg-name="sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVTCmMu7aWMdwkRk6gWVvd4fOT73yq7su82t735HmuCA&s=10",group-title="sport",sport
 https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.m3u
